@@ -1,4 +1,4 @@
-# Customer Review Sentiment Analysis
+# SentimentIQ
 
 A beginner-friendly NLP project that classifies customer reviews as **positive, neutral, or negative**, and presents results in a Streamlit dashboard.
 
